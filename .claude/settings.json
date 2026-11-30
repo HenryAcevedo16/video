@@ -1,0 +1,60 @@
+{
+  "env": {
+    "CLAUDE_CODE_DISABLE_ADVISOR_TOOL": "1"
+  },
+  "permissions": {
+    "deny": [
+      "Read(//**/.env)",
+      "Read(//**/.env.*)",
+      "Read(//**/*.env)",
+      "Read(//**/*.pem)",
+      "Read(//**/*.key)",
+      "Read(//**/*.pfx)",
+      "Read(//**/*.p12)",
+      "Read(//**/*.ppk)",
+      "Read(//**/id_rsa*)",
+      "Read(//**/id_ed25519*)",
+      "Read(//**/id_ecdsa*)",
+      "Read(//**/credentials)",
+      "Read(//**/credentials.*)",
+      "Read(//**/*credentials*.json)",
+      "Read(//**/client_secret*.json)",
+      "Read(//**/secrets.*)",
+      "Read(//**/auth.json)",
+      "Read(//**/token.json)",
+      "Read(//**/.npmrc)",
+      "Read(//**/.netrc)",
+      "Read(//**/.git-credentials)",
+      "Read(//**/.pypirc)",
+      "Read(//**/*.sqlite)",
+      "Read(//**/*.sqlite3)",
+      "Read(//**/*.sqlite-*)",
+      "Read(//**/*.sqlite3-*)",
+      "Read(//**/*.db)",
+      "Read(//**/*.db-*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.azure/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.config/gh/**)",
+      "Read(~/.config/gcloud/**)",
+      "Read(~/.claude.json)",
+      "Read(~/.claude.json.*)",
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/.claude/backups/**)",
+      "Read(~/.codex/config.toml*)",
+      "Read(~/.gemini/**)",
+      "Read(~/AppData/Local/BraveSoftware/**)",
+      "Read(~/AppData/Local/Google/Chrome/User Data/**)",
+      "Read(//**/.credentials.json)"
+    ],
+    "ask": [
+      "mcp__plugin_context-mode_context-mode__ctx_index",
+      "mcp__plugin_context-mode_context-mode__ctx_execute",
+      "mcp__plugin_context-mode_context-mode__ctx_batch",
+      "mcp__plugin_context-mode_context-mode__ctx_purge",
+      "mcp__plugin_context-mode_context-mode__ctx_upgrade",
+      "Read(/.local/**)"
+    ]
+  }
+}

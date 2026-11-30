@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "segments": [
+    {
+      "id": "segmento-banco",
+      "trackId": "voz",
+      "style": "principal",
+      "startFrame": 10,
+      "endFrame": 21,
+      "words": [
+        {
+          "text": "Prueba",
+          "startFrame": 10,
+          "endFrame": 15
+        },
+        {
+          "text": "local",
+          "startFrame": 15,
+          "endFrame": 21
+        }
+      ]
+    }
+  ]
+}

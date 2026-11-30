@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phase0": {
+      "command": "E:/proyectos/redes/.venv/Scripts/python.exe",
+      "args": ["-B", "E:/proyectos/redes/scripts/phase0-mcp.py", "--actor", "gemini"]
+    }
+  }
+}

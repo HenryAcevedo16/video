@@ -1,0 +1,13 @@
+{
+  "name": "phase0-remotion-probe",
+  "private": true,
+  "scripts": {
+    "render:phase0": "node verify.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.547"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "segments": [
+    {
+      "id": "segmento-poc",
+      "trackId": "voz",
+      "style": "principal",
+      "startFrame": 15,
+      "endFrame": 30,
+      "words": [
+        {
+          "text": "Prueba",
+          "startFrame": 15,
+          "endFrame": 22
+        },
+        {
+          "text": "vertical",
+          "startFrame": 22,
+          "endFrame": 30
+        }
+      ]
+    }
+  ]
+}

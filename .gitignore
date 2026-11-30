@@ -1,0 +1,6 @@
+.local/
+.venv/
+node_modules/
+phase0-downloads/
+*.sqlite3
+.env

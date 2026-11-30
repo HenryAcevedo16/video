@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "projectId": "poc-450",
+  "revision": 1,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": {
+      "num": 30,
+      "den": 1
+    }
+  },
+  "workingColor": {
+    "space": "rgb",
+    "primaries": "bt709",
+    "transfer": "iec61966-2-1",
+    "matrix": "gbr",
+    "range": "full"
+  },
+  "referenceFormat": "png-rgba",
+  "designAssetId": "tokens",
+  "scenes": [
+    {
+      "id": "hook-remotion",
+      "engine": "remotion",
+      "durationFrames": 165,
+      "base": {
+        "id": "fondo",
+        "sourceAssetId": "remotion",
+        "entry": "hook-remotion-fondo",
+        "resourceIds": [
+          "fuente"
+        ]
+      },
+      "layers": []
+    },
+    {
+      "id": "showcase-hyperframes",
+      "engine": "hyperframes",
+      "durationFrames": 165,
+      "base": {
+        "id": "fondo",
+        "sourceAssetId": "hyperframes",
+        "entry": "showcase-hyperframes-fondo",
+        "resourceIds": [
+          "fuente"
+        ]
+      },
+      "layers": []
+    },
+    {
+      "id": "hybrid-finale",
+      "engine": "hyperframes",
+      "durationFrames": 150,
+      "base": {
+        "id": "fondo",
+        "sourceAssetId": "hyperframes",
+        "entry": "hybrid-finale-fondo",
+        "resourceIds": [
+          "fuente"
+        ]
+      },
+      "layers": [
+        {
+          "id": "capa-final",
+          "engine": "remotion",
+          "sourceAssetId": "remotion",
+          "entry": "capa-final",
+          "startFrame": 15,
+          "durationFrames": 120,
+          "z": 10,
+          "alpha": "straight",
+          "resourceIds": [
+            "fuente"
+          ]
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "fromSceneId": "hook-remotion",
+      "toSceneId": "showcase-hyperframes",
+      "type": "slideleft",
+      "durationFrames": 15
+    },
+    {
+      "fromSceneId": "showcase-hyperframes",
+      "toSceneId": "hybrid-finale",
+      "type": "fade",
+      "durationFrames": 15
+    }
+  ],
+  "audio": {
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "tracks": [
+      {
+        "id": "voz",
+        "assetId": "pulso",
+        "role": "voice",
+        "startFrame": 15,
+        "durationFrames": 20,
+        "sourceInSample": 0,
+        "gainDb": 0
+      },
+      {
+        "id": "sfx-157",
+        "assetId": "pulso",
+        "role": "sfx",
+        "startFrame": 157,
+        "durationFrames": 8,
+        "sourceInSample": 0,
+        "gainDb": 0
+      },
+      {
+        "id": "sfx-307",
+        "assetId": "pulso",
+        "role": "sfx",
+        "startFrame": 307,
+        "durationFrames": 8,
+        "sourceInSample": 0,
+        "gainDb": 0
+      }
+    ],
+    "marks": [
+      {
+        "id": "marca-157",
+        "trackId": "sfx-157",
+        "frame": 157,
+        "kind": "onset"
+      },
+      {
+        "id": "marca-307",
+        "trackId": "sfx-307",
+        "frame": 307,
+        "kind": "onset"
+      }
+    ]
+  },
+  "captions": {
+    "assetId": "subtitulos",
+    "z": 20,
+    "startFrame": 15,
+    "durationFrames": 420
+  },
+  "output": {
+    "container": "mp4",
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "color": {
+      "primaries": "bt709",
+      "transfer": "bt709",
+      "matrix": "bt709",
+      "range": "limited"
+    },
+    "audioCodec": "aac-lc"
+  },
+  "assets": [
+    {
+      "id": "remotion",
+      "path": "recursos/Remotion entrada.txt",
+      "kind": "engine-source",
+      "metadata": {
+        "engine": "remotion"
+      },
+      "sha256": "782889af578057d153f6da55b03816dc55a9edb620b8324c8d4391d4f1730575"
+    },
+    {
+      "id": "hyperframes",
+      "path": "recursos/HyperFrames escena ñ.txt",
+      "kind": "engine-source",
+      "metadata": {
+        "engine": "hyperframes"
+      },
+      "sha256": "076ae6ffdf1e073fb8c2ca9cd9a154625ab6729387694b4714122a0e569b03b3"
+    },
+    {
+      "id": "fuente",
+      "path": "recursos/Fuente síntetica.txt",
+      "kind": "font",
+      "metadata": {
+        "description": "Synthetic font reference for schema validation"
+      },
+      "sha256": "79930a110b1c02d7c78449a5aa71929bef094f76396672c2870513f5a0814e85"
+    },
+    {
+      "id": "pulso",
+      "path": "recursos/Pulso 48 kHz.wav",
+      "kind": "audio",
+      "metadata": {
+        "audio": {
+          "sampleRateHz": 48000,
+          "channels": 1,
+          "sampleCount": 48000
+        }
+      },
+      "sha256": "0496f0330bd51eaac43007cd6c15a6bddadd508cf74be30b320d27932930f2ba"
+    },
+    {
+      "id": "tokens",
+      "path": "design/tokens.json",
+      "kind": "design",
+      "sha256": "6edbddd5f42f4a87bab59cb641f878ec8e7c3163e00db75db1b04dcdf3b4f5e5"
+    },
+    {
+      "id": "subtitulos",
+      "kind": "captions",
+      "path": "subtitulos/poc.json",
+      "sha256": "52b2c51c7c7616cf17909ec0d93c37ce0eaf7b9e0e51192de4aeaf50e606cc38"
+    }
+  ]
+}
